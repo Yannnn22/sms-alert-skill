@@ -1,0 +1,30 @@
+{
+  "name": "sms-alert-skill",
+  "version": "1.0.0",
+  "description": "向监护人发送短信预警的 OpenClaw 技能",
+  "main": "dist/index.js",
+  "scripts": {
+   "build": "tsc",
+    "dev": "tsc --watch"
+ },
+ "keywords": [
+    "openclaw",
+    "skill",
+    "sms",
+    "alert",
+    "aliyun"
+ ],
+  "author": "Zhuanz",
+  "license": "MIT",
+  "dependencies": {
+    "@alicloud/dysmsapi20170525": "^4.5.0",
+    "@alicloud/openapi-client": "^0.4.15",
+    "@alicloud/tea-util": "^1.4.11",
+    "axios": "^1.6.0",
+    "dotenv": "^17.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.9.3"
+  }
+}

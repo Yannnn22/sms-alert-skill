@@ -1,0 +1,36 @@
+{
+ "name": "sms-alert-skill",
+ "version": "1.0.0",
+  "description": "向监护人发送短信预警（OpenClaw Skill）",
+  "author": "Zhuanz",
+ "skills": [
+    {
+      "action": "send-sms-alert",
+      "description": "向指定手机号发送诈骗预警短信",
+      "parameters": [
+        {
+          "name": "phoneNumber",
+          "type": "string",
+          "required": true,
+          "description": "监护人手机号"
+        },
+        {
+          "name": "message",
+          "type": "string",
+          "required": true,
+          "description": "预警内容"
+        },
+        {
+          "name": "riskLevel",
+          "type": "string",
+          "required": false,
+          "default": "高危",
+          "description": "风险等级"
+        }
+      ],
+      "permissions": [
+        "network"
+      ]
+    }
+  ]
+}
